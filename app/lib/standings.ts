@@ -15,6 +15,10 @@ export interface MatchRecord {
   time: string | null;
   homeScore: number | null;
   awayScore: number | null;
+  homeYellow: number;
+  homeRed: number;
+  awayYellow: number;
+  awayRed: number;
 }
 
 export type ScoreEntry = { home: string; away: string };
@@ -30,6 +34,9 @@ export interface StandingRow {
   goalsAgainst: number;
   goalDifference: number;
   points: number;
+  // Real cards from the CBF data only: simulated games add none.
+  yellowCards: number;
+  redCards: number;
 }
 
 export function initialScoresFromMatches(matches: MatchRecord[]): Scores {
@@ -53,7 +60,19 @@ export function computeStandings(
     stats[id] = {
       teamId: id, played: 0, won: 0, drawn: 0, lost: 0,
       goalsFor: 0, goalsAgainst: 0, goalDifference: 0, points: 0,
+      yellowCards: 0, redCards: 0,
     };
+  }
+
+  // Cards come from the real matches, whatever score the user has typed in.
+  for (const m of matches) {
+    const home = stats[m.home];
+    const away = stats[m.away];
+    if (!home || !away) continue;
+    home.yellowCards += m.homeYellow;
+    home.redCards += m.homeRed;
+    away.yellowCards += m.awayYellow;
+    away.redCards += m.awayRed;
   }
 
   for (const m of matches) {

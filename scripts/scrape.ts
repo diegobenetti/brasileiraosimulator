@@ -22,6 +22,11 @@ interface Match {
   time: string | null;
   homeScore: number | null;
   awayScore: number | null;
+  // Cards shown to each side, from the CBF "penalidades" list (0 for unplayed games).
+  homeYellow: number;
+  homeRed: number;
+  awayYellow: number;
+  awayRed: number;
 }
 
 // CBF API shapes (only the fields we use)
@@ -40,6 +45,14 @@ interface CbfJogo {
   visitante: CbfClube;
   data: string; // "dd/mm/yyyy" or "A Definir"
   hora: string;
+  penalidades?: CbfPenalidade[];
+}
+
+// One event of the match: goals (tipo "GOL") and cards (tipo "PENALIDADE").
+interface CbfPenalidade {
+  tipo: string;
+  resultado: string; // for cards: "AMARELO", "VERMELHO", "VERMELHO2AMARELO" (second yellow)
+  clube_id: string;
 }
 
 interface CbfRodadaResponse {
@@ -203,9 +216,18 @@ async function fetchText(url: string): Promise<string> {
   return httpGet(url, 'text/html');
 }
 
-async function fetchJson<T>(url: string): Promise<T> {
-  const text = await httpGet(url, 'application/json');
-  return JSON.parse(text) as T;
+// The CBF API intermittently answers 502/503, so retry server errors a few times.
+async function fetchJson<T>(url: string, attempts = 4): Promise<T> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const text = await httpGet(url, 'application/json');
+      return JSON.parse(text) as T;
+    } catch (err) {
+      const serverError = err instanceof Error && /^5\d\d /.test(err.message);
+      if (!serverError || attempt >= attempts) throw err;
+      await sleep(1000 * attempt);
+    }
+  }
 }
 
 function parseDate(brDate: string): string | null {
@@ -219,6 +241,20 @@ function parseScore(gols: string | null | undefined): number | null {
   if (gols === null || gols === undefined || gols === '') return null;
   const n = parseInt(gols, 10);
   return isNaN(n) ? null : n;
+}
+
+// A second yellow ("VERMELHO2AMARELO") counts as a red: the first yellow is
+// already its own "AMARELO" event.
+function countCards(jogo: CbfJogo, clubeId: string, unknown: Set<string>): { yellow: number; red: number } {
+  let yellow = 0;
+  let red = 0;
+  for (const p of jogo.penalidades ?? []) {
+    if (p.tipo !== 'PENALIDADE' || p.clube_id !== clubeId) continue;
+    if (p.resultado === 'AMARELO') yellow++;
+    else if (p.resultado.startsWith('VERMELHO')) red++;
+    else unknown.add(p.resultado);
+  }
+  return { yellow, red };
 }
 
 function sleep(ms: number): Promise<void> {
@@ -258,6 +294,7 @@ async function main() {
   const existingDisplayNames = loadExistingDisplayNames();
   const teams: Record<string, Team> = {};
   const matches: Match[] = [];
+  const unknownCardResults = new Set<string>();
 
   for (let round = 1; round <= totalRounds; round++) {
     const url = `https://www.cbf.com.br/api/cbf/jogos/campeonato/${competitionId}/rodada/${round}/fase`;
@@ -280,6 +317,9 @@ async function main() {
         escudo: GE_GLOBO_ESCUDOS[visitante.id] ?? visitante.url_escudo,
       };
 
+      const homeCards = countCards(jogo, mandante.id, unknownCardResults);
+      const awayCards = countCards(jogo, visitante.id, unknownCardResults);
+
       matches.push({
         id: jogo.id_jogo,
         num: parseInt(jogo.num_jogo, 10),
@@ -290,6 +330,10 @@ async function main() {
         time: jogo.hora?.trim() || null,
         homeScore: parseScore(mandante.gols),
         awayScore: parseScore(visitante.gols),
+        homeYellow: homeCards.yellow,
+        homeRed: homeCards.red,
+        awayYellow: awayCards.yellow,
+        awayRed: awayCards.red,
       });
     }
 
@@ -298,6 +342,10 @@ async function main() {
   }
 
   console.log(`\n\n${Object.keys(teams).length} times, ${matches.length} jogos no total.`);
+
+  if (unknownCardResults.size > 0) {
+    console.warn(`Aviso: penalidades não contadas como cartão: ${[...unknownCardResults].join(', ')}`);
+  }
 
   matches.sort((a, b) => a.round - b.round || a.num - b.num);
 

@@ -90,6 +90,16 @@ function ScoreInput({
   );
 }
 
+function CardIcon({ color, label }: { color: string; label: string }) {
+  return (
+    <span
+      role="img"
+      aria-label={label}
+      className={`inline-block w-2 h-3 rounded-[2px] align-middle ${color}`}
+    />
+  );
+}
+
 function StandingsTable({
   standings,
   teams,
@@ -117,6 +127,12 @@ function StandingsTable({
               <th className="text-center py-2 w-8 font-medium hidden sm:table-cell">GC</th>
               <th className="text-center py-2 w-8 font-medium">SG</th>
               <th className="text-center py-2 w-9 font-medium">Pts</th>
+              <th className="text-center py-2 w-7 font-medium" title="Cartões amarelos">
+                <CardIcon color="bg-yellow-400" label="Cartões amarelos" />
+              </th>
+              <th className="text-center py-2 w-7 pr-1 font-medium" title="Cartões vermelhos">
+                <CardIcon color="bg-red-500" label="Cartões vermelhos" />
+              </th>
             </tr>
           </thead>
           <tbody>
@@ -151,6 +167,8 @@ function StandingsTable({
                     {row.goalDifference > 0 ? `+${row.goalDifference}` : row.goalDifference}
                   </td>
                   <td className="text-center py-1.5 font-bold">{row.points}</td>
+                  <td className="text-center py-1.5 text-gray-400">{row.yellowCards}</td>
+                  <td className="text-center py-1.5 pr-1 text-gray-400">{row.redCards}</td>
                 </tr>
               );
             })}

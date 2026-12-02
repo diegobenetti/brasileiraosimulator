@@ -8,7 +8,11 @@
     "date": "2026-01-28",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831890",
@@ -19,7 +23,11 @@
     "date": "2026-01-29",
     "time": "21:30",
     "homeScore": 4,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831891",
@@ -30,7 +38,11 @@
     "date": "2026-01-28",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 1
   },
   {
     "id": "831892",
@@ -41,7 +53,11 @@
     "date": "2026-01-28",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 2
   },
   {
     "id": "831893",
@@ -52,7 +68,11 @@
     "date": "2026-01-29",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831894",
@@ -63,7 +83,11 @@
     "date": "2026-01-28",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 5,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831895",
@@ -74,7 +98,11 @@
     "date": "2026-01-28",
     "time": "19:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831896",
@@ -85,7 +113,11 @@
     "date": "2026-01-28",
     "time": "19:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 1,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "831897",
@@ -96,7 +128,11 @@
     "date": "2026-01-28",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831898",
@@ -107,7 +143,11 @@
     "date": "2026-01-28",
     "time": "20:00",
     "homeScore": 4,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831899",
@@ -118,7 +158,11 @@
     "date": "2026-02-04",
     "time": "19:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831900",
@@ -129,7 +173,11 @@
     "date": "2026-02-05",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "831901",
@@ -140,7 +188,11 @@
     "date": "2026-02-04",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831902",
@@ -151,7 +203,11 @@
     "date": "2026-02-04",
     "time": "21:30",
     "homeScore": 5,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "831903",
@@ -162,7 +218,11 @@
     "date": "2026-02-04",
     "time": "19:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831904",
@@ -173,7 +233,11 @@
     "date": "2026-02-05",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831905",
@@ -184,7 +248,11 @@
     "date": "2026-02-04",
     "time": "21:30",
     "homeScore": 5,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831906",
@@ -195,7 +263,11 @@
     "date": "2026-02-19",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "831907",
@@ -206,7 +278,11 @@
     "date": "2026-02-05",
     "time": "19:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831908",
@@ -217,7 +293,11 @@
     "date": "2026-02-04",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831909",
@@ -228,7 +308,11 @@
     "date": "2026-02-12",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 6,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831910",
@@ -239,7 +323,11 @@
     "date": "2026-02-11",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "831911",
@@ -250,7 +338,11 @@
     "date": "2026-02-11",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "831912",
@@ -261,7 +353,11 @@
     "date": "2026-02-12",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831913",
@@ -272,7 +368,11 @@
     "date": "2026-02-11",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 5,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831914",
@@ -283,7 +383,11 @@
     "date": "2026-02-11",
     "time": "20:00",
     "homeScore": 3,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831915",
@@ -294,7 +398,11 @@
     "date": "2026-02-12",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831916",
@@ -305,7 +413,11 @@
     "date": "2026-02-12",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "831917",
@@ -316,7 +428,11 @@
     "date": "2026-02-10",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831918",
@@ -327,7 +443,11 @@
     "date": "2026-02-11",
     "time": "19:00",
     "homeScore": 3,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831919",
@@ -338,7 +458,11 @@
     "date": "2026-09-02",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831920",
@@ -349,7 +473,11 @@
     "date": "2026-07-23",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831921",
@@ -360,7 +488,11 @@
     "date": "2026-02-26",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831922",
@@ -371,7 +503,11 @@
     "date": "2026-02-25",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "831923",
@@ -382,7 +518,11 @@
     "date": "2026-02-25",
     "time": "19:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 2,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831924",
@@ -393,7 +533,11 @@
     "date": "2026-02-25",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "831925",
@@ -404,7 +548,11 @@
     "date": "2026-02-25",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 1
   },
   {
     "id": "831926",
@@ -415,7 +563,11 @@
     "date": "2026-02-25",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831927",
@@ -426,7 +578,11 @@
     "date": "2026-07-17",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "831928",
@@ -437,7 +593,11 @@
     "date": "2026-02-25",
     "time": "19:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831929",
@@ -448,7 +608,11 @@
     "date": "2026-03-11",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831930",
@@ -459,7 +623,11 @@
     "date": "2026-03-12",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831931",
@@ -470,7 +638,11 @@
     "date": "2026-03-12",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831932",
@@ -481,7 +653,11 @@
     "date": "2026-03-11",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831933",
@@ -492,7 +668,11 @@
     "date": "2026-03-10",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "831934",
@@ -503,7 +683,11 @@
     "date": "2026-03-11",
     "time": "19:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831935",
@@ -514,7 +698,11 @@
     "date": "2026-03-12",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831936",
@@ -525,7 +713,11 @@
     "date": "2026-03-29",
     "time": "19:30",
     "homeScore": 4,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831937",
@@ -536,7 +728,11 @@
     "date": "2026-03-11",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831938",
@@ -547,7 +743,11 @@
     "date": "2026-03-12",
     "time": "19:00",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831939",
@@ -558,7 +758,11 @@
     "date": "2026-03-15",
     "time": "16:00",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "831940",
@@ -569,7 +773,11 @@
     "date": "2026-03-14",
     "time": "20:30",
     "homeScore": 0,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831941",
@@ -580,7 +788,11 @@
     "date": "2026-03-15",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831942",
@@ -591,7 +803,11 @@
     "date": "2026-03-15",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831943",
@@ -602,7 +818,11 @@
     "date": "2026-03-15",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831944",
@@ -613,7 +833,11 @@
     "date": "2026-03-15",
     "time": "20:30",
     "homeScore": 3,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 2
   },
   {
     "id": "831945",
@@ -624,7 +848,11 @@
     "date": "2026-03-15",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831946",
@@ -635,7 +863,11 @@
     "date": "2026-03-15",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831947",
@@ -646,7 +878,11 @@
     "date": "2026-03-14",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831948",
@@ -657,7 +893,11 @@
     "date": "2026-03-16",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831949",
@@ -668,7 +908,11 @@
     "date": "2026-03-19",
     "time": "20:00",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831950",
@@ -679,7 +923,11 @@
     "date": "2026-03-18",
     "time": "21:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "831951",
@@ -690,7 +938,11 @@
     "date": "2026-03-18",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831952",
@@ -701,7 +953,11 @@
     "date": "2026-03-18",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "831953",
@@ -712,7 +968,11 @@
     "date": "2026-03-18",
     "time": "20:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831954",
@@ -723,7 +983,11 @@
     "date": "2026-03-18",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831955",
@@ -734,7 +998,11 @@
     "date": "2026-03-19",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831956",
@@ -745,7 +1013,11 @@
     "date": "2026-03-18",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831957",
@@ -756,7 +1028,11 @@
     "date": "2026-03-18",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831958",
@@ -767,7 +1043,11 @@
     "date": "2026-03-19",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831959",
@@ -778,7 +1058,11 @@
     "date": "2026-03-21",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "831960",
@@ -789,7 +1073,11 @@
     "date": "2026-03-22",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831961",
@@ -800,7 +1088,11 @@
     "date": "2026-03-21",
     "time": "21:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 1
   },
   {
     "id": "831962",
@@ -811,7 +1103,11 @@
     "date": "2026-03-22",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "831963",
@@ -822,7 +1118,11 @@
     "date": "2026-03-21",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831964",
@@ -833,7 +1133,11 @@
     "date": "2026-03-22",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831965",
@@ -844,7 +1148,11 @@
     "date": "2026-03-22",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "831966",
@@ -855,7 +1163,11 @@
     "date": "2026-03-22",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "831967",
@@ -866,7 +1178,11 @@
     "date": "2026-03-22",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831968",
@@ -877,7 +1193,11 @@
     "date": "2026-03-22",
     "time": "16:00",
     "homeScore": 4,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831970",
@@ -888,7 +1208,11 @@
     "date": "2026-04-01",
     "time": "21:30",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "831971",
@@ -899,7 +1223,11 @@
     "date": "2026-04-01",
     "time": "19:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831972",
@@ -910,7 +1238,11 @@
     "date": "2026-04-02",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831973",
@@ -921,7 +1253,11 @@
     "date": "2026-04-02",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831974",
@@ -932,7 +1268,11 @@
     "date": "2026-04-02",
     "time": "21:30",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 1
   },
   {
     "id": "831975",
@@ -943,7 +1283,11 @@
     "date": "2026-04-01",
     "time": "20:00",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831976",
@@ -954,7 +1298,11 @@
     "date": "2026-04-01",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831977",
@@ -965,7 +1313,11 @@
     "date": "2026-04-01",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831978",
@@ -976,7 +1328,11 @@
     "date": "2026-04-01",
     "time": "20:00",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831979",
@@ -987,7 +1343,11 @@
     "date": "2026-04-02",
     "time": "19:00",
     "homeScore": 0,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "831980",
@@ -998,7 +1358,11 @@
     "date": "2026-04-05",
     "time": "17:30",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "831981",
@@ -1009,7 +1373,11 @@
     "date": "2026-04-04",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831982",
@@ -1020,7 +1388,11 @@
     "date": "2026-04-04",
     "time": "18:30",
     "homeScore": 4,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "831983",
@@ -1031,7 +1403,11 @@
     "date": "2026-04-05",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "831984",
@@ -1042,7 +1418,11 @@
     "date": "2026-04-05",
     "time": "20:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "831985",
@@ -1053,7 +1433,11 @@
     "date": "2026-04-05",
     "time": "17:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831986",
@@ -1064,7 +1448,11 @@
     "date": "2026-04-05",
     "time": "20:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "831987",
@@ -1075,7 +1463,11 @@
     "date": "2026-04-04",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "831988",
@@ -1086,7 +1478,11 @@
     "date": "2026-04-05",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "831989",
@@ -1097,7 +1493,11 @@
     "date": "2026-04-05",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "831990",
@@ -1108,7 +1508,11 @@
     "date": "2026-04-12",
     "time": "18:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "831991",
@@ -1119,7 +1523,11 @@
     "date": "2026-04-12",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "831992",
@@ -1130,7 +1538,11 @@
     "date": "2026-04-11",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831993",
@@ -1141,7 +1553,11 @@
     "date": "2026-04-12",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 2,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "831994",
@@ -1152,7 +1568,11 @@
     "date": "2026-04-11",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 5,
+    "homeRed": 2,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831995",
@@ -1163,7 +1583,11 @@
     "date": "2026-04-12",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "831996",
@@ -1174,7 +1598,11 @@
     "date": "2026-04-11",
     "time": "20:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 2
   },
   {
     "id": "831997",
@@ -1185,7 +1613,11 @@
     "date": "2026-04-12",
     "time": "11:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "831998",
@@ -1196,7 +1628,11 @@
     "date": "2026-04-11",
     "time": "16:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "831999",
@@ -1207,7 +1643,11 @@
     "date": "2026-04-11",
     "time": "16:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832000",
@@ -1218,7 +1658,11 @@
     "date": "2026-04-19",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832001",
@@ -1229,7 +1673,11 @@
     "date": "2026-04-18",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832002",
@@ -1240,7 +1688,11 @@
     "date": "2026-04-19",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832003",
@@ -1251,7 +1703,11 @@
     "date": "2026-04-19",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832004",
@@ -1262,7 +1718,11 @@
     "date": "2026-04-19",
     "time": "18:30",
     "homeScore": 4,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832005",
@@ -1273,7 +1733,11 @@
     "date": "2026-04-18",
     "time": "20:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832006",
@@ -1284,7 +1748,11 @@
     "date": "2026-04-19",
     "time": "11:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832007",
@@ -1295,7 +1763,11 @@
     "date": "2026-04-19",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 1,
+    "awayRed": 1
   },
   {
     "id": "832008",
@@ -1306,7 +1778,11 @@
     "date": "2026-04-18",
     "time": "20:00",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832009",
@@ -1317,7 +1793,11 @@
     "date": "2026-04-18",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832010",
@@ -1328,7 +1808,11 @@
     "date": "2026-04-26",
     "time": "20:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "832011",
@@ -1339,7 +1823,11 @@
     "date": "2026-04-25",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832012",
@@ -1350,7 +1838,11 @@
     "date": "2026-04-25",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832013",
@@ -1361,7 +1853,11 @@
     "date": "2026-04-26",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832014",
@@ -1372,7 +1868,11 @@
     "date": "2026-04-26",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832015",
@@ -1383,7 +1883,11 @@
     "date": "2026-04-26",
     "time": "20:30",
     "homeScore": 0,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832016",
@@ -1394,7 +1898,11 @@
     "date": "2026-04-26",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 2
   },
   {
     "id": "832017",
@@ -1405,7 +1913,11 @@
     "date": "2026-04-26",
     "time": "18:30",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 6,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832018",
@@ -1416,7 +1928,11 @@
     "date": "2026-04-25",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832019",
@@ -1427,7 +1943,11 @@
     "date": "2026-04-25",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832020",
@@ -1438,7 +1958,11 @@
     "date": "2026-05-03",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832021",
@@ -1449,7 +1973,11 @@
     "date": "2026-05-02",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832022",
@@ -1460,7 +1988,11 @@
     "date": "2026-05-03",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832023",
@@ -1471,7 +2003,11 @@
     "date": "2026-05-02",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832024",
@@ -1482,7 +2018,11 @@
     "date": "2026-05-03",
     "time": "20:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832025",
@@ -1493,7 +2033,11 @@
     "date": "2026-05-02",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 3,
+    "awayYellow": 6,
+    "awayRed": 1
   },
   {
     "id": "832026",
@@ -1504,7 +2048,11 @@
     "date": "2026-05-03",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832027",
@@ -1515,7 +2063,11 @@
     "date": "2026-05-02",
     "time": "20:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832028",
@@ -1526,7 +2078,11 @@
     "date": "2026-05-02",
     "time": "18:30",
     "homeScore": 4,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 1
   },
   {
     "id": "832029",
@@ -1537,7 +2093,11 @@
     "date": "2026-05-03",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832030",
@@ -1548,7 +2108,11 @@
     "date": "2026-05-09",
     "time": "18:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832031",
@@ -1559,7 +2123,11 @@
     "date": "2026-05-10",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832032",
@@ -1570,7 +2138,11 @@
     "date": "2026-05-10",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832033",
@@ -1581,7 +2153,11 @@
     "date": "2026-05-10",
     "time": "18:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832034",
@@ -1592,7 +2168,11 @@
     "date": "2026-05-10",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832035",
@@ -1603,7 +2183,11 @@
     "date": "2026-05-10",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832036",
@@ -1614,7 +2198,11 @@
     "date": "2026-05-10",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832037",
@@ -1625,7 +2213,11 @@
     "date": "2026-05-09",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832038",
@@ -1636,7 +2228,11 @@
     "date": "2026-05-09",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832039",
@@ -1647,7 +2243,11 @@
     "date": "2026-05-10",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 2,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832040",
@@ -1658,7 +2258,11 @@
     "date": "2026-05-16",
     "time": "19:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832041",
@@ -1669,7 +2273,11 @@
     "date": "2026-05-17",
     "time": "16:00",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 6,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832042",
@@ -1680,7 +2288,11 @@
     "date": "2026-05-17",
     "time": "11:00",
     "homeScore": 0,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832043",
@@ -1691,7 +2303,11 @@
     "date": "2026-05-16",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832044",
@@ -1702,7 +2318,11 @@
     "date": "2026-05-17",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832045",
@@ -1713,7 +2333,11 @@
     "date": "2026-05-16",
     "time": "18:30",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832046",
@@ -1724,7 +2348,11 @@
     "date": "2026-05-16",
     "time": "18:30",
     "homeScore": 4,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832047",
@@ -1735,7 +2363,11 @@
     "date": "2026-05-17",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832048",
@@ -1746,7 +2378,11 @@
     "date": "2026-05-17",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832049",
@@ -1757,7 +2393,11 @@
     "date": "2026-05-17",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832050",
@@ -1768,7 +2408,11 @@
     "date": "2026-05-23",
     "time": "21:00",
     "homeScore": 0,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 6,
+    "homeRed": 1,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "832051",
@@ -1779,7 +2423,11 @@
     "date": "2026-05-24",
     "time": "20:30",
     "homeScore": 0,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832052",
@@ -1790,7 +2438,11 @@
     "date": "2026-05-23",
     "time": "17:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832053",
@@ -1801,7 +2453,11 @@
     "date": "2026-05-24",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832054",
@@ -1812,7 +2468,11 @@
     "date": "2026-05-23",
     "time": "19:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832055",
@@ -1823,7 +2483,11 @@
     "date": "2026-05-24",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832056",
@@ -1834,7 +2498,11 @@
     "date": "2026-05-23",
     "time": "19:00",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832057",
@@ -1845,7 +2513,11 @@
     "date": "2026-05-25",
     "time": "20:00",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832058",
@@ -1856,7 +2528,11 @@
     "date": "2026-05-23",
     "time": "17:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832059",
@@ -1867,7 +2543,11 @@
     "date": "2026-05-24",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 2,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832060",
@@ -1878,7 +2558,11 @@
     "date": "2026-05-30",
     "time": "16:00",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 1
   },
   {
     "id": "832061",
@@ -1889,7 +2573,11 @@
     "date": "2026-05-31",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832062",
@@ -1900,7 +2588,11 @@
     "date": "2026-05-30",
     "time": "20:00",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832063",
@@ -1911,7 +2603,11 @@
     "date": "2026-05-31",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832064",
@@ -1922,7 +2618,11 @@
     "date": "2026-05-31",
     "time": "11:00",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832065",
@@ -1933,7 +2633,11 @@
     "date": "2026-05-31",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832066",
@@ -1944,7 +2648,11 @@
     "date": "2026-05-30",
     "time": "17:30",
     "homeScore": 1,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832067",
@@ -1955,7 +2663,11 @@
     "date": "2026-05-30",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832068",
@@ -1966,7 +2678,11 @@
     "date": "2026-05-30",
     "time": "17:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 1
   },
   {
     "id": "832069",
@@ -1977,7 +2693,11 @@
     "date": "2026-05-31",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832070",
@@ -1988,7 +2708,11 @@
     "date": "2026-07-17",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 2
   },
   {
     "id": "832071",
@@ -1999,7 +2723,11 @@
     "date": "2026-07-16",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832072",
@@ -2010,7 +2738,11 @@
     "date": "2026-07-22",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832073",
@@ -2021,7 +2753,11 @@
     "date": "2026-07-23",
     "time": "19:30",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832074",
@@ -2032,7 +2768,11 @@
     "date": "2026-07-17",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832075",
@@ -2043,7 +2783,11 @@
     "date": "2026-07-21",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832076",
@@ -2054,7 +2798,11 @@
     "date": "2026-07-22",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 1,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "832077",
@@ -2065,7 +2813,11 @@
     "date": "2026-07-22",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832078",
@@ -2076,7 +2828,11 @@
     "date": "2026-07-16",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832079",
@@ -2087,7 +2843,11 @@
     "date": "2026-07-22",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832080",
@@ -2098,7 +2858,11 @@
     "date": "2026-07-26",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "832081",
@@ -2109,7 +2873,11 @@
     "date": "2026-07-25",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832082",
@@ -2120,7 +2888,11 @@
     "date": "2026-07-25",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832083",
@@ -2131,7 +2903,11 @@
     "date": "2026-07-26",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832084",
@@ -2142,7 +2918,11 @@
     "date": "2026-07-26",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832085",
@@ -2153,7 +2933,11 @@
     "date": "2026-07-26",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832086",
@@ -2164,7 +2948,11 @@
     "date": "2026-07-26",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "832087",
@@ -2175,7 +2963,11 @@
     "date": "2026-07-25",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832088",
@@ -2186,7 +2978,11 @@
     "date": "2026-07-26",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832089",
@@ -2197,7 +2993,11 @@
     "date": "2026-07-26",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832090",
@@ -2208,7 +3008,11 @@
     "date": "2026-07-29",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832091",
@@ -2219,7 +3023,11 @@
     "date": "2026-09-16",
     "time": "19:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832092",
@@ -2230,7 +3038,11 @@
     "date": "2026-10-02",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "832093",
@@ -2241,7 +3053,11 @@
     "date": "2026-07-30",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832094",
@@ -2252,7 +3068,11 @@
     "date": "2026-07-29",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832095",
@@ -2263,7 +3083,11 @@
     "date": "2026-10-03",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832096",
@@ -2274,7 +3098,11 @@
     "date": "2026-07-29",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832097",
@@ -2285,7 +3113,11 @@
     "date": "2026-07-30",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832098",
@@ -2296,7 +3128,11 @@
     "date": "2026-07-29",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 3,
+    "homeRed": 2,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832099",
@@ -2307,7 +3143,11 @@
     "date": "2026-11-14",
     "time": "20:30",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832100",
@@ -2318,7 +3158,11 @@
     "date": "2026-08-09",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832101",
@@ -2329,7 +3173,11 @@
     "date": "2026-08-08",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832102",
@@ -2340,7 +3188,11 @@
     "date": "2026-08-09",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832103",
@@ -2351,7 +3203,11 @@
     "date": "2026-08-09",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832104",
@@ -2362,7 +3218,11 @@
     "date": "2026-08-09",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832105",
@@ -2373,7 +3233,11 @@
     "date": "2026-08-09",
     "time": "11:00",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832106",
@@ -2384,7 +3248,11 @@
     "date": "2026-08-08",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832107",
@@ -2395,7 +3263,11 @@
     "date": "2026-08-08",
     "time": "20:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832108",
@@ -2406,7 +3278,11 @@
     "date": "2026-08-09",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832109",
@@ -2417,7 +3293,11 @@
     "date": "2026-08-08",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832110",
@@ -2428,7 +3308,11 @@
     "date": "2026-08-15",
     "time": "16:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832111",
@@ -2439,7 +3323,11 @@
     "date": "2026-08-16",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832112",
@@ -2450,7 +3338,11 @@
     "date": "2026-08-15",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832113",
@@ -2461,7 +3353,11 @@
     "date": "2026-08-16",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832114",
@@ -2472,7 +3368,11 @@
     "date": "2026-08-16",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 5
+    "awayScore": 5,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832115",
@@ -2483,7 +3383,11 @@
     "date": "2026-08-16",
     "time": "16:00",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832116",
@@ -2494,7 +3398,11 @@
     "date": "2026-08-17",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832117",
@@ -2505,7 +3413,11 @@
     "date": "2026-08-15",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832118",
@@ -2516,7 +3428,11 @@
     "date": "2026-08-16",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "832119",
@@ -2527,7 +3443,11 @@
     "date": "2026-08-16",
     "time": "11:00",
     "homeScore": 3,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832120",
@@ -2538,7 +3458,11 @@
     "date": "2026-08-22",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832121",
@@ -2549,7 +3473,11 @@
     "date": "2026-08-24",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832122",
@@ -2560,7 +3488,11 @@
     "date": "2026-08-23",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 2
   },
   {
     "id": "832123",
@@ -2571,7 +3503,11 @@
     "date": "2026-08-23",
     "time": "16:00",
     "homeScore": 4,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832124",
@@ -2582,7 +3518,11 @@
     "date": "2026-08-23",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 2
   },
   {
     "id": "832125",
@@ -2593,7 +3533,11 @@
     "date": "2026-08-22",
     "time": "20:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832126",
@@ -2604,7 +3548,11 @@
     "date": "2026-08-22",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832127",
@@ -2615,7 +3563,11 @@
     "date": "2026-08-23",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832128",
@@ -2626,7 +3578,11 @@
     "date": "2026-08-23",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832129",
@@ -2637,7 +3593,11 @@
     "date": "2026-08-23",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832130",
@@ -2648,7 +3608,11 @@
     "date": "2026-08-30",
     "time": "16:00",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832131",
@@ -2659,7 +3623,11 @@
     "date": "2026-08-29",
     "time": "21:20",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832132",
@@ -2670,7 +3638,11 @@
     "date": "2026-08-29",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832133",
@@ -2681,7 +3653,11 @@
     "date": "2026-08-30",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832134",
@@ -2692,7 +3668,11 @@
     "date": "2026-08-30",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832135",
@@ -2703,7 +3683,11 @@
     "date": "2026-08-29",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832136",
@@ -2714,7 +3698,11 @@
     "date": "2026-08-30",
     "time": "18:30",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832137",
@@ -2725,7 +3713,11 @@
     "date": "2026-08-30",
     "time": "11:00",
     "homeScore": 3,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832138",
@@ -2736,7 +3728,11 @@
     "date": "2026-08-30",
     "time": "19:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "832139",
@@ -2747,7 +3743,11 @@
     "date": "2026-08-31",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832140",
@@ -2758,7 +3758,11 @@
     "date": "2026-09-05",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832141",
@@ -2769,7 +3773,11 @@
     "date": "2026-09-06",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832142",
@@ -2780,7 +3788,11 @@
     "date": "2026-09-05",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832143",
@@ -2791,7 +3803,11 @@
     "date": "2026-09-06",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832144",
@@ -2802,7 +3818,11 @@
     "date": "2026-09-05",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832145",
@@ -2813,7 +3833,11 @@
     "date": "2026-09-06",
     "time": "16:00",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832146",
@@ -2824,7 +3848,11 @@
     "date": "2026-09-06",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832147",
@@ -2835,7 +3863,11 @@
     "date": "2026-09-06",
     "time": "11:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832148",
@@ -2846,7 +3878,11 @@
     "date": "2026-09-07",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832149",
@@ -2857,7 +3893,11 @@
     "date": "2026-09-06",
     "time": "16:00",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832151",
@@ -2868,7 +3908,11 @@
     "date": "2026-09-13",
     "time": "17:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832152",
@@ -2879,7 +3923,11 @@
     "date": "2026-09-12",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832153",
@@ -2890,7 +3938,11 @@
     "date": "2026-09-12",
     "time": "21:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832154",
@@ -2901,7 +3953,11 @@
     "date": "2026-09-12",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 1
   },
   {
     "id": "832155",
@@ -2912,7 +3968,11 @@
     "date": "2026-09-13",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832156",
@@ -2923,7 +3983,11 @@
     "date": "2026-09-12",
     "time": "16:00",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832157",
@@ -2934,7 +3998,11 @@
     "date": "2026-09-12",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832158",
@@ -2945,7 +4013,11 @@
     "date": "2026-09-11",
     "time": "21:00",
     "homeScore": 3,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832159",
@@ -2956,7 +4028,11 @@
     "date": "2026-09-14",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832160",
@@ -2967,7 +4043,11 @@
     "date": "2026-09-12",
     "time": "17:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 7,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 1
   },
   {
     "id": "832161",
@@ -2978,7 +4058,11 @@
     "date": "2026-09-20",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832162",
@@ -2989,7 +4073,11 @@
     "date": "2026-09-19",
     "time": "20:30",
     "homeScore": 5,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832163",
@@ -3000,7 +4088,11 @@
     "date": "2026-09-19",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832164",
@@ -3011,7 +4103,11 @@
     "date": "2026-09-20",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832165",
@@ -3022,7 +4118,11 @@
     "date": "2026-09-19",
     "time": "17:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832166",
@@ -3033,7 +4133,11 @@
     "date": "2026-09-19",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832167",
@@ -3044,7 +4148,11 @@
     "date": "2026-09-20",
     "time": "11:00",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832168",
@@ -3055,7 +4163,11 @@
     "date": "2026-09-20",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832169",
@@ -3066,7 +4178,11 @@
     "date": "2026-09-20",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832170",
@@ -3077,7 +4193,11 @@
     "date": "2026-09-19",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832171",
@@ -3088,7 +4208,11 @@
     "date": "2026-10-08",
     "time": "21:30",
     "homeScore": 4,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832172",
@@ -3099,7 +4223,11 @@
     "date": "2026-10-07",
     "time": "20:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 1,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832173",
@@ -3110,7 +4238,11 @@
     "date": "2026-10-08",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 6,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "832174",
@@ -3121,7 +4253,11 @@
     "date": "2026-10-08",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832175",
@@ -3132,7 +4268,11 @@
     "date": "2026-10-07",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 1
   },
   {
     "id": "832176",
@@ -3143,7 +4283,11 @@
     "date": "2026-10-07",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832177",
@@ -3154,7 +4298,11 @@
     "date": "2026-10-07",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832178",
@@ -3165,7 +4313,11 @@
     "date": "2026-10-08",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832179",
@@ -3176,7 +4328,11 @@
     "date": "2026-10-07",
     "time": "20:00",
     "homeScore": 4,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832180",
@@ -3187,7 +4343,11 @@
     "date": "2026-10-07",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832181",
@@ -3198,7 +4358,11 @@
     "date": "2026-10-11",
     "time": "17:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832182",
@@ -3209,7 +4373,11 @@
     "date": "2026-10-10",
     "time": "18:00",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832183",
@@ -3220,7 +4388,11 @@
     "date": "2026-10-10",
     "time": "21:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832184",
@@ -3231,7 +4403,11 @@
     "date": "2026-10-11",
     "time": "17:30",
     "homeScore": 4,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832185",
@@ -3242,7 +4418,11 @@
     "date": "2026-10-12",
     "time": "21:00",
     "homeScore": 4,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832186",
@@ -3253,7 +4433,11 @@
     "date": "2026-10-11",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 5,
+    "awayRed": 0
   },
   {
     "id": "832187",
@@ -3264,7 +4448,11 @@
     "date": "2026-10-11",
     "time": "17:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832188",
@@ -3275,7 +4463,11 @@
     "date": "2026-10-12",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832189",
@@ -3286,7 +4478,11 @@
     "date": "2026-10-11",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832190",
@@ -3297,7 +4493,11 @@
     "date": "2026-10-12",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832191",
@@ -3308,7 +4508,11 @@
     "date": "2026-10-18",
     "time": "16:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832192",
@@ -3319,7 +4523,11 @@
     "date": "2026-10-17",
     "time": "18:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832193",
@@ -3330,7 +4538,11 @@
     "date": "2026-10-17",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832194",
@@ -3341,7 +4553,11 @@
     "date": "2026-10-19",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832195",
@@ -3352,7 +4568,11 @@
     "date": "2026-10-16",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 1
   },
   {
     "id": "832196",
@@ -3363,7 +4583,11 @@
     "date": "2026-10-17",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832197",
@@ -3374,7 +4598,11 @@
     "date": "2026-10-18",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832198",
@@ -3385,7 +4613,11 @@
     "date": "2026-10-17",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832199",
@@ -3396,7 +4628,11 @@
     "date": "2026-10-18",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832200",
@@ -3407,7 +4643,11 @@
     "date": "2026-10-18",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832201",
@@ -3418,7 +4658,11 @@
     "date": "2026-10-26",
     "time": "20:00",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832202",
@@ -3429,7 +4673,11 @@
     "date": "2026-10-24",
     "time": "18:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832203",
@@ -3440,7 +4688,11 @@
     "date": "2026-10-24",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832204",
@@ -3451,7 +4703,11 @@
     "date": "2026-10-24",
     "time": "18:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832205",
@@ -3462,7 +4718,11 @@
     "date": "2026-10-24",
     "time": "16:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832206",
@@ -3473,7 +4733,11 @@
     "date": "2026-10-23",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832207",
@@ -3484,7 +4748,11 @@
     "date": "2026-10-24",
     "time": "16:30",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832208",
@@ -3495,7 +4763,11 @@
     "date": "2026-10-26",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832209",
@@ -3506,7 +4778,11 @@
     "date": "2026-10-24",
     "time": "16:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832210",
@@ -3517,7 +4793,11 @@
     "date": "2026-10-24",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832211",
@@ -3528,7 +4808,11 @@
     "date": "2026-10-28",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832212",
@@ -3539,7 +4823,11 @@
     "date": "2026-10-29",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 4
+    "awayScore": 4,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832213",
@@ -3550,7 +4838,11 @@
     "date": "2026-10-28",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832214",
@@ -3561,7 +4853,11 @@
     "date": "2026-10-30",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832215",
@@ -3572,7 +4868,11 @@
     "date": "2026-10-28",
     "time": "19:30",
     "homeScore": 3,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832216",
@@ -3583,7 +4883,11 @@
     "date": "2026-10-29",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "832217",
@@ -3594,7 +4898,11 @@
     "date": "2026-10-29",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832218",
@@ -3605,7 +4913,11 @@
     "date": "2026-10-31",
     "time": "16:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832219",
@@ -3616,7 +4928,11 @@
     "date": "2026-10-28",
     "time": "21:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832220",
@@ -3627,7 +4943,11 @@
     "date": "2026-10-28",
     "time": "21:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832221",
@@ -3638,7 +4958,11 @@
     "date": "2026-11-04",
     "time": "19:30",
     "homeScore": 3,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832222",
@@ -3649,7 +4973,11 @@
     "date": "2026-11-04",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832223",
@@ -3660,7 +4988,11 @@
     "date": "2026-11-04",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 5,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 2
   },
   {
     "id": "832224",
@@ -3671,7 +5003,11 @@
     "date": "2026-11-05",
     "time": "19:30",
     "homeScore": 6,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832225",
@@ -3682,7 +5018,11 @@
     "date": "2026-11-02",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832226",
@@ -3693,7 +5033,11 @@
     "date": "2026-11-05",
     "time": "21:30",
     "homeScore": 3,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832227",
@@ -3704,7 +5048,11 @@
     "date": "2026-11-03",
     "time": "21:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 2,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832228",
@@ -3715,7 +5063,11 @@
     "date": "2026-11-04",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832229",
@@ -3726,7 +5078,11 @@
     "date": "2026-11-06",
     "time": "20:00",
     "homeScore": 0,
-    "awayScore": 3
+    "awayScore": 3,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832230",
@@ -3737,7 +5093,11 @@
     "date": "2026-11-03",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832231",
@@ -3748,7 +5108,11 @@
     "date": "2026-11-18",
     "time": "20:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832232",
@@ -3759,7 +5123,11 @@
     "date": "2026-11-19",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832233",
@@ -3770,7 +5138,11 @@
     "date": "2026-11-19",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832234",
@@ -3781,7 +5153,11 @@
     "date": "2026-11-18",
     "time": "21:30",
     "homeScore": 4,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832235",
@@ -3792,7 +5168,11 @@
     "date": "2026-11-14",
     "time": "18:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832236",
@@ -3803,7 +5183,11 @@
     "date": "2026-11-18",
     "time": "20:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832237",
@@ -3814,7 +5198,11 @@
     "date": "2026-11-18",
     "time": "21:30",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832238",
@@ -3825,7 +5213,11 @@
     "date": "2026-11-18",
     "time": "19:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 6,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832239",
@@ -3836,7 +5228,11 @@
     "date": "2026-11-19",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "832240",
@@ -3847,7 +5243,11 @@
     "date": "2026-11-18",
     "time": "20:00",
     "homeScore": 2,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832241",
@@ -3858,7 +5258,11 @@
     "date": "2026-11-22",
     "time": "18:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832242",
@@ -3869,7 +5273,11 @@
     "date": "2026-11-23",
     "time": "20:00",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 1,
+    "awayYellow": 4,
+    "awayRed": 1
   },
   {
     "id": "832243",
@@ -3880,7 +5288,11 @@
     "date": "2026-11-23",
     "time": "21:00",
     "homeScore": 0,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832244",
@@ -3891,7 +5303,11 @@
     "date": "2026-11-21",
     "time": "16:30",
     "homeScore": 1,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832245",
@@ -3902,7 +5318,11 @@
     "date": "2026-11-22",
     "time": "19:30",
     "homeScore": 1,
-    "awayScore": 0
+    "awayScore": 0,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 1
   },
   {
     "id": "832246",
@@ -3912,8 +5332,12 @@
     "away": "20001",
     "date": "2026-11-25",
     "time": "20:00",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 1,
+    "awayScore": 1,
+    "homeYellow": 3,
+    "homeRed": 1,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832247",
@@ -3924,7 +5348,11 @@
     "date": "2026-11-23",
     "time": "19:30",
     "homeScore": 2,
-    "awayScore": 5
+    "awayScore": 5,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 7,
+    "awayRed": 0
   },
   {
     "id": "832248",
@@ -3935,7 +5363,11 @@
     "date": "2026-11-22",
     "time": "16:00",
     "homeScore": 4,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 6,
+    "awayRed": 0
   },
   {
     "id": "832249",
@@ -3946,7 +5378,11 @@
     "date": "2026-11-21",
     "time": "17:30",
     "homeScore": 0,
-    "awayScore": 1
+    "awayScore": 1,
+    "homeYellow": 2,
+    "homeRed": 1,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832250",
@@ -3957,7 +5393,11 @@
     "date": "2026-11-21",
     "time": "21:00",
     "homeScore": 1,
-    "awayScore": 2
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832251",
@@ -3967,8 +5407,12 @@
     "away": "59849",
     "date": "2026-11-27",
     "time": "20:00",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 0,
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 1,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "832252",
@@ -3978,8 +5422,12 @@
     "away": "61377",
     "date": "2026-11-28",
     "time": "21:00",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 1,
+    "awayScore": 2,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832253",
@@ -3989,8 +5437,12 @@
     "away": "20022",
     "date": "2026-11-26",
     "time": "20:00",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 3,
+    "awayScore": 1,
+    "homeYellow": 1,
+    "homeRed": 0,
+    "awayYellow": 4,
+    "awayRed": 0
   },
   {
     "id": "832254",
@@ -4000,8 +5452,12 @@
     "away": "20013",
     "date": "2026-11-29",
     "time": "18:30",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 3,
+    "awayScore": 1,
+    "homeYellow": 4,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "832255",
@@ -4011,8 +5467,12 @@
     "away": "20052",
     "date": "2026-11-29",
     "time": "18:30",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 3,
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832256",
@@ -4022,8 +5482,12 @@
     "away": "60646",
     "date": "2026-11-29",
     "time": "19:30",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 0,
+    "awayScore": 2,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 2,
+    "awayRed": 0
   },
   {
     "id": "832257",
@@ -4033,8 +5497,12 @@
     "away": "20007",
     "date": "2026-11-29",
     "time": "18:30",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 1,
+    "awayScore": 0,
+    "homeYellow": 2,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 1
   },
   {
     "id": "832258",
@@ -4044,8 +5512,12 @@
     "away": "20016",
     "date": "2026-11-29",
     "time": "16:00",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 2,
+    "awayScore": 2,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832259",
@@ -4055,8 +5527,12 @@
     "away": "20008",
     "date": "2026-11-29",
     "time": "16:00",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 2,
+    "awayScore": 3,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 3,
+    "awayRed": 0
   },
   {
     "id": "832260",
@@ -4066,8 +5542,12 @@
     "away": "20002",
     "date": "2026-11-24",
     "time": "18:00",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 3,
+    "awayScore": 0,
+    "homeYellow": 3,
+    "homeRed": 0,
+    "awayYellow": 1,
+    "awayRed": 0
   },
   {
     "id": "832261",
@@ -4078,7 +5558,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832262",
@@ -4089,7 +5573,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832263",
@@ -4100,7 +5588,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832264",
@@ -4111,7 +5603,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832265",
@@ -4122,7 +5618,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832266",
@@ -4133,7 +5633,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832267",
@@ -4144,7 +5648,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832268",
@@ -4155,7 +5663,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832269",
@@ -4166,7 +5678,11 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   },
   {
     "id": "832270",
@@ -4177,6 +5693,10 @@
     "date": "2026-12-02",
     "time": "21:30",
     "homeScore": null,
-    "awayScore": null
+    "awayScore": null,
+    "homeYellow": 0,
+    "homeRed": 0,
+    "awayYellow": 0,
+    "awayRed": 0
   }
 ]
