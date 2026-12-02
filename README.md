@@ -28,7 +28,7 @@ npm install
 npm run dev
 ```
 
-Abra [http://localhost:3002/brasileirao-simulator](http://localhost:3002/brasileirao-simulator).
+Abra [http://localhost:3002/brasileiraosimulator](http://localhost:3002/brasileiraosimulator).
 
 ## Build estático (GitHub Pages)
 
