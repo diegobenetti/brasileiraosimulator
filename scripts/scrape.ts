@@ -243,8 +243,10 @@ function parseScore(gols: string | null | undefined): number | null {
   return isNaN(n) ? null : n;
 }
 
-// A second yellow ("VERMELHO2AMARELO") counts as a red: the first yellow is
-// already its own "AMARELO" event.
+// Every red counts once. The CBF API labels all reds "VERMELHO2AMARELO" (no
+// plain "VERMELHO" in 2026), and most have no earlier "AMARELO" for the same
+// person, so it can't tell a direct red from a second yellow. Cards to staff
+// (técnicos, auxiliares) come in the same list and are counted too.
 function countCards(jogo: CbfJogo, clubeId: string, unknown: Set<string>): { yellow: number; red: number } {
   let yellow = 0;
   let red = 0;
